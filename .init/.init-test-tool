@@ -1,0 +1,4 @@
+{
+    "command": "python manage.py test",
+    "working_directory": "/tmp/kavia/workspace/code-generation/real-time-tic-tac-toe-2898-2907/tic_tac_toe_backend"
+}
